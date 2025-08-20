@@ -1,0 +1,396 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding-top: 60px; /* espaço para a barra fixa */
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: white;
+}
+
+/* Barra fixa */
+.barra-fixa {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px; /* altura fixa para a barra */
+    background-color: #001f3f;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    z-index: 1000;
+}
+
+.logo {
+    color: #FFD700;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    gap: 15px;
+}
+
+.botao {
+    background-color: #001f3f;
+    color: white;
+    border: none;
+    padding: 6px 15px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.botao:hover {
+    background-color: #003366;
+}
+
+.botao.ativo {
+    background-color: #FFD700;
+    color: black;
+}
+
+/* Cabeçalho (apenas para a página inicial) */
+.cabecalho {
+    padding-top: 100px;
+    padding-bottom: 40px;
+    background-color: black;
+    text-align: center;
+}
+
+.cabecalho h1 {
+    color: #FFD700;
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.cabecalho p {
+    color: white;
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.botoes-cabecalho {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.botao-cabecalho {
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+}
+
+.vermelho {
+    background-color: #e74c3c;
+}
+
+.roxo {
+    background-color: #8e44ad;
+}
+
+/* Container de filmes e séries */
+.destaque {
+    padding: 30px;
+}
+
+.azul {
+    background-color: #001f3f;
+}
+
+.preto {
+    background-color: black;
+}
+
+.topo-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.topo-container h2 {
+    color: white;
+    font-size: 1.8em;
+}
+
+.ver-todos {
+    color: #FFD700;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.ver-todos:hover {
+    text-decoration: underline;
+}
+
+/* Grade de filmes e séries */
+.grade {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Item individual (cartaz) */
+.item {
+    text-align: center;
+}
+
+.item a {
+    display: block; /* Ocupa a largura total para ser clicável */
+    text-decoration: none;
+    color: white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+    overflow: hidden; /* para a sombra não vazar */
+}
+
+.item a:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.5);
+}
+
+.item img {
+    width: 100%;
+    height: 350px;
+    object-fit: contain; /* Alterado para não cortar a imagem */
+    border-radius: 10px;
+    display: block;
+}
+
+.item p {
+    margin-top: 10px;
+    font-size: 1em;
+    color: white;
+}
+
+/* Rodapé */
+.rodape {
+    background-color: #001f3f;
+    padding: 40px 30px 20px;
+    color: white;
+}
+
+.rodape-topo {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px; /* Espaçamento entre os blocos do rodapé */
+}
+
+.info-site {
+    flex-basis: 40%;
+}
+
+.info-site h3 {
+    color: #FFD700;
+    font-size: 1.2em;
+    margin-bottom: 5px;
+}
+
+.info-site p {
+    font-size: 0.9em;
+    max-width: 90%;
+}
+
+.categorias {
+    flex-basis: 50%; /* Aumentado para melhor distribuição */
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.categorias div {
+    flex-basis: 48%; /* Para duas colunas de links */
+}
+
+.categorias h4 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.categorias a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    margin-bottom: 5px;
+    font-size: 0.9em;
+}
+
+.categorias a:hover {
+    text-decoration: underline;
+}
+
+/* Rodapé final */
+.rodape-final {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 0.8em;
+    color: #66aaff;
+}
+
+.rodape-final hr {
+    border: none;
+    border-top: 1px solid #66aaff;
+    margin-bottom: 10px;
+}
+
+/* Estilos para as páginas de Filmes e Séries */
+.pagina-titulo {
+    margin-top: 60px; /* Para a barra fixa */
+    padding: 20px 30px;
+}
+
+.categorias-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px 10px;
+    gap: 10px;
+}
+
+.categoria-botao {
+    background-color: #001f3f;
+    color: white;
+    border: none;
+    padding: 6px 15px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.categoria-botao:hover {
+    background-color: #003366;
+}
+
+.categoria-botao.ativo {
+    background-color: #FFD700;
+    color: black;
+}
+
+/* --- ESTILOS PARA AS PÁGINAS DE DETALHES DE FILME/SÉRIE --- */
+.pagina-detalhe {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    padding: 40px 30px;
+    margin-top: 60px; /* Para a barra fixa */
+}
+
+.poster-container {
+    /* Largura fixa para a imagem */
+    flex: 0 0 250px;
+    max-width: 250px;
+    text-align: center;
+    margin-right: 40px;
+}
+
+.poster-container img {
+    /* Ajustado para padronizar a altura */
+    width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.info-container {
+    flex: 1;
+    min-width: 300px; /* Garante que o container não fique muito estreito */
+}
+
+.info-container h1 {
+    color: #FFD700;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.info-container h2 {
+    color: white;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.info-container p {
+    font-size: 1em;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.info-container strong {
+    color: #FFD700;
+}
+
+.elenco-lista {
+    list-style: none;
+    padding: 0;
+    margin-top: 5px;
+}
+
+.elenco-lista li {
+    display: inline;
+    margin-right: 10px;
+    color: #ccc;
+    font-size: 0.9em;
+}
+
+/* --- MEDIA QUERIES PARA RESPONSIVIDADE --- */
+
+/* Telas menores que 768px (tablets em modo retrato) */
+@media (max-width: 768px) {
+    .grade {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .rodape-topo {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .info-site, .categorias {
+        flex-basis: 100%;
+    }
+    /* Estilos para a página de detalhes em telas menores */
+    .pagina-detalhe {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .poster-container {
+        margin-right: 0;
+        margin-bottom: 20px;
+        flex: 0 0 100%;
+        max-width: 80%;
+    }
+}
+
+/* Telas menores que 480px (smartphones) */
+@media (max-width: 480px) {
+    .grade {
+        grid-template-columns: 1fr;
+    }
+    .barra-fixa, .rodape {
+        padding: 0 15px;
+    }
+    .cabecalho h1 {
+        font-size: 2em;
+    }
+    .categorias div {
+        flex-basis: 100%; /* Para os links do rodapé ficarem em uma coluna */
+    }
+    .info-container h1 {
+        font-size: 2em;
+    }
+    .pagina-detalhe {
+        padding: 20px 15px;
+    }
+}
